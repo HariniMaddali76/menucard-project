@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Delights - Interactive Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gourmet Delights</h1>
+            <p class="tagline">Savor the flavor of excellence</p>
+        </header>
+        
+        <div class="menu-controls">
+            <input type="text" class="search-box" placeholder="Search for dishes...">
+            <button class="filter-btn active" data-filter="all">All Items</button>
+            <button class="filter-btn" data-filter="appetizer">Appetizers</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+            <button class="filter-btn" data-filter="beverage">Beverages</button>
+        </div>
+        
+        <div class="menu-grid" id="menu-container">
+            <!-- Menu items will be dynamically inserted here -->
+        </div>
+        
+        <div class="cart-summary" id="cart-summary">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count">0</span>
+            <span class="cart-total">Total: $0.00</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
